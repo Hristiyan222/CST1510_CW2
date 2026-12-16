@@ -1,3 +1,9 @@
+"""
+load_data.py - Week 10: fill the database. Safe to run again.
+
+Run it:  python load_data.py
+"""
+
 from pathlib import Path
 
 from app_model.db import connect_database
