@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Quake Watch
 
 A small web app that shows live earthquake data, charts it, and lets a logged-in user ask an AI questions about it.
@@ -32,6 +31,3 @@ To use the Ask AI page, copy `.streamlit/secrets.toml.example` to `.streamlit/se
 | `app_model/session.py` | remembers who is logged in |
 | `app_model/ai.py` | asks the AI about the data |
 | `tests/` | automatic checks |
-=======
-# CST1510_CW2
->>>>>>> origin/main
